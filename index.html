@@ -3,10 +3,12 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
         <link href="styles.css" rel="stylesheet">
-        <title>MessyPrincy</title>
+        <title>MessyPrincy | Java &amp; Python Developer</title>
+        <meta name="description" content="Self-taught developer building Minecraft plugins in Java and currently learning Rust. Looking for a junior backend role.">
         <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&amp;display=swap" rel="stylesheet">
         <link href="https://fonts.googleapis.com/css2?family=Geist+Pixel&display=swap" rel="stylesheet">
         <link href="https://fonts.googleapis.com/css2?family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet">
@@ -18,9 +20,10 @@
 
                     <a href="https://github.com/MessyPrincy"><img id="logo" src="/logo.png" alt="MessyPrincy.Dev" class="rounded-3"></a>
 
-                    <div id="nav-center" class="navbar-nav d-flex flex-row gap-4 justify-content-center">
+                    <div id="nav-center" class="navbar-nav d-flex flex-row gap-2 gap-sm-4 justify-content-center">
                         <a class="nav-link" href="#home">Home</a>
                         <a class="nav-link" href="#about">About</a>
+                        <a class="nav-link" href="#experience">Work</a>
                         <a class="nav-link" href="#projects">Projects</a>
                     </div>
 
@@ -32,20 +35,20 @@
         </header>
         <main>
             <section id="home" class="d-flex align-items-center justify-content-center">
-                <div class="text-center">
+                <div class="text-center px-3">
                     <h1 id="title">MessyPrincy.dev</h1>
-                    <p id="under-title">I'm a <span id="profession">developer</span> with a passion for programming.</p>
-                    <p id="under-title">Driven by a enthusiasm for problem-solving, cybersecurity, and professional growth.</p>
+                    <p class="under-title">I'm a <span id="profession">developer</span> building Minecraft plugins in Java, currently learning Rust.</p>
+                    <p class="under-title">Looking for a junior backend role. <a class="text-nowrap" href="mailto:gprinceand@gmail.com">Email me</a></p>
                 </div>
             </section>
             <section id="about" class="d-flex align-items-top justify-content-center">
-                <div class="w-50 mx-auto">
-                    <h1 id="about-me-header" class="text-center">About me</h1>
+                <div id="about-content">
+                    <h2 class="section-header text-center">About me</h2>
 
                     <div class="container border pt-2 rounded-4" id="custom-terminal">
                     <div class="d-flex justify-content-between border-bottom border-secondary pb-2 mb-3" id="terminal-title">
                         <span>bash — messyprincy@aboutme: ~</span>
-                        <div>
+                        <div class="text-nowrap">
                         <span class="mx-1">●</span><span class="mx-1">●</span><span class="mx-1">●</span>
                         </div>
                     </div>
@@ -56,6 +59,7 @@
                         <pre>Commands:
     - <span class="command-link" data-command="about">about</span>
     - <span class="command-link" data-command="skills">skills</span>
+    - <span class="command-link" data-command="courses">courses</span>
     - <span class="command-link" data-command="github">github</span>
     - <span class="command-link" data-command="organization">organization</span></pre>
                         </div>
@@ -63,60 +67,85 @@
                     </div>
                 </div>
             </section>
-            <section id="projects" class="py-5">
+            <section id="experience">
                 <div class="container">
+                    <h2 class="section-header text-center">Experience</h2>
+                    <p class="section-intro text-center">Community Minecraft server, <a href="https://github.com/DougDougDevDev">DougDougDevDev</a></p>
+
+                    <ol class="experience-list">
+                        <li class="experience-item">
+                            <h3>Lead Developer <span class="badge bg-primary">Current</span></h3>
+                            <p>Leading development of an upcoming season with a small team, including brand-new custom plugins and an original storyline.</p>
+                        </li>
+                        <li class="experience-item">
+                            <h3>Lead Developer</h3>
+                            <p>Led a full season from development to release, working with another developer and a builder.</p>
+                        </li>
+                        <li class="experience-item">
+                            <h3>Developer</h3>
+                            <p>Implemented the features for an entire SMP season, turning the team lead's requirements into working gameplay.</p>
+                        </li>
+                    </ol>
+                </div>
+            </section>
+            <section id="projects">
+                <div class="container">
+                    <h2 class="section-header text-center mb-4">Projects</h2>
                     <div class="row g-4 justify-content-center">
                         <div class="col-12 col-md-6 col-lg-4">
                             <div class="project-box border rounded-4 position-relative h-100 p-4 text-white overflow-hidden shadow-sm">
                                 <div class="w-75 text-start">
-                                    <h2 class="project-header fs-3 fw-bold mb-0">Meßy's Relics</h2>
+                                    <h3 class="project-header fs-3 fw-bold mb-0">Meßy's Relics</h3>
                                     <span class="badge bg-primary mt-1">Java</span>
                                 </div>
                                 <div class="w-75 ms-auto text-end mt-5 pt-3">
                                     <p class="project-body mb-0 small opacity-90">
-                                        A fun mod and plugin made for configurable lootboxes-like items in Minecraft. Loot tables, spawning and items fully configurable
+                                        A fun mod and plugin made for configurable lootbox-like items in Minecraft. Loot tables, spawning and items fully configurable
                                     </p>
                                 </div>
 
-                                <a href="https://modrinth.com/mod/relics-messyprincy" class="stretched-link"></a>
+                                <a href="https://modrinth.com/mod/relics-messyprincy" class="stretched-link" aria-label="Meßy's Relics on Modrinth"></a>
                             </div>
                         </div>
                         <div class="col-12 col-md-6 col-lg-4">
                             <div class="project-box border rounded-4 position-relative h-100 p-4 text-white overflow-hidden shadow-sm">
                                 <div class="w-75 text-start">
-                                    <h2 class="project-header fs-3 fw-bold mb-0">Meßy's Journal</h2>
+                                    <h3 class="project-header fs-3 fw-bold mb-0">Meßy's Journal</h3>
                                     <span class="badge bg-primary mt-1">Java</span>
                                 </div>
                                 <div class="w-75 ms-auto text-end mt-5 pt-3">
                                     <p class="project-body mb-0 small opacity-90">
-                                        A fully configurable journal paper plugin designed for Minecraft server. Made for ease-of-use, flexibility and production-ready.
+                                        A fully configurable journal paper plugin designed for Minecraft servers. Easy to use, flexible and production-ready.
                                     </p>
                                 </div>
 
-                                <a href="https://github.com/MessyPrincy/journal" class="stretched-link"></a>
+                                <a href="https://github.com/MessyPrincy/journal" class="stretched-link" aria-label="Meßy's Journal on GitHub"></a>
                             </div>
                         </div>
                         <div class="col-12 col-md-6 col-lg-4">
                             <div class="project-box border rounded-4 position-relative h-100 p-4 text-white overflow-hidden shadow-sm">
                                 <div class="w-75 text-start">
-                                    <h2 class="project-header fs-3 fw-bold mb-0">Program Silver</h2>
+                                    <h3 class="project-header fs-3 fw-bold mb-0">Program Silver</h3>
                                     <span class="badge bg-primary mt-1">Python</span>
+                                    <span class="badge bg-secondary mt-1">In development</span>
                                 </div>
                                 <div class="w-75 ms-auto text-end mt-5 pt-3">
                                     <p class="project-body mb-0 small opacity-90">
-                                        You've heard that name before, haven't you?
+                                        A small command-line game written in Python. You've heard that name before, haven't you?
                                     </p>
                                 </div>
 
-                                <a href="https://github.com/MessyPrincy/Silver" class="stretched-link"></a>
+                                <a href="https://github.com/MessyPrincy/Silver" class="stretched-link" aria-label="Program Silver on GitHub"></a>
                             </div>
                         </div>
                     </div>
                 </div>
             </section>
         </main>
-        <footer>
-
+        <footer class="text-center py-4">
+            <a href="mailto:gprinceand@gmail.com">gprinceand@gmail.com</a>
+            <span class="mx-2">·</span>
+            <a href="https://github.com/MessyPrincy">GitHub</a>
         </footer>
         <script src="script.js"></script>
     </body>

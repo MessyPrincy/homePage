@@ -10,14 +10,19 @@ const responses = {
     help: `Commands:
     - <span class="command-link" data-command="about">about</span>
     - <span class="command-link" data-command="skills">skills</span>
+    - <span class="command-link" data-command="courses">courses</span>
     - <span class="command-link" data-command="github">github</span>
     - <span class="command-link" data-command="organization">organization</span>`,
-    about: `Hi, I'm Messy; a self-taught developer who enriches his skills through passion projects, work in online communities, and building hands-on solutions to real-world problems.`,
+    about: `Hi, I'm Messy; a self-taught developer. I build Minecraft plugins in Java and lead development for a community Minecraft server. I'm currently learning Rust and looking for a junior backend role.`,
     skills: `    [Frontend]: HTML, CSS, Bootstrap
-    [Backend]: Flask, SQLite, MariaDB, MySQL, Python
-    [Other Skills]: Java, C, Linux, Git, APIs, Kanban Boards`,
+    [Backend]: Java, Python, MariaDB, MySQL, SQLite
+    [Other Skills]: C, Linux, Git, APIs, Kanban Boards
+    [Learning]: Rust`,
+    courses: `    - CS50x (Harvard), final project remaining
+    - CS50 Python (Harvard), final project remaining
+    - MOOC.fi Java Programming (University of Helsinki), in progress`,
     github: `Check out my work: <a class="terminal-a" href="https://github.com/MessyPrincy">https://github.com/MessyPrincy</a>`,
-    organization: `Experiences with working in teams, such as <a class="terminal-a" href="https://github.com/DougDougDevDev">https://github.com/DougDougDevDev</a>`
+    organization: `Lead developer on a community Minecraft server, working with a small team: <a class="terminal-a" href="https://github.com/DougDougDevDev">https://github.com/DougDougDevDev</a>`
 };
 let titleCurrentIndex = 0;
 let professionCurrentIndex = 0;
@@ -69,8 +74,8 @@ function createInputLine() {
   wrapper.className = 'text-start p-2 terminal-text';
   wrapper.innerHTML = `
     <div class="d-flex align-items-center">
-      <span class="me-2">[~] $</span>
-      <input type="text" class="terminal-input" autocomplete="off">
+      <span class="me-2 text-nowrap">[~] $</span>
+      <input type="text" class="terminal-input" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Terminal command">
     </div>
   `;
   terminalBody.appendChild(wrapper);
@@ -84,7 +89,10 @@ function runCommand(rawCommand) {
   const command = rawCommand.trim().toLowerCase();
 
   const liveInput = terminalBody.querySelector('.terminal-input:not([disabled])');
-  if (liveInput) liveInput.disabled = true;
+  if (liveInput) {
+    liveInput.value = rawCommand;
+    liveInput.disabled = true;
+  }
 
   if (command === 'clear') {
     terminalBody.innerHTML = '';
@@ -92,7 +100,7 @@ function runCommand(rawCommand) {
     const outputWrapper = document.createElement('div');
     outputWrapper.className = 'text-start p-2 terminal-text';
 
-    if (responses[command]) {
+    if (Object.hasOwn(responses, command)) {
       const pre = document.createElement('pre');
       pre.innerHTML = responses[command];
       outputWrapper.appendChild(pre);
@@ -105,19 +113,20 @@ function runCommand(rawCommand) {
     terminalBody.appendChild(outputWrapper);
   }
 
-  createInputLine();
-  terminalBody.scrollTop = terminalBody.scrollHeight;
+  return createInputLine();
 }
 
 function handleKeydown(event) {
   if (event.key !== 'Enter') return;
-  runCommand(event.target.value);
+  runCommand(event.target.value).focus();
 }
 
 document.addEventListener('click', function(event) {
   const link = event.target.closest('[data-command]');
   if (!link) return;
-  runCommand(link.dataset.command);
+  const input = runCommand(link.dataset.command);
+  // Skip on touch devices, where focusing would pop up the keyboard
+  if (window.matchMedia('(hover: hover)').matches) input.focus();
 });
 
 async function cycleProfessions(pauseMs = 1500) {

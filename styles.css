@@ -1,6 +1,6 @@
 :root {
     --text-main: #DBD3D3;
-    --text-sub: #A19C9C;
+    --text-sub: #D6D0D0;
     --terminal-bg: rgba(33, 37, 41, 0.35);
     --terminal-border: 1px solid grey;
     --project-box: linear-gradient(135deg, #2b2d42 50%, #1a1a2e 50%);
@@ -15,7 +15,7 @@
 
 img {
     display: block;
-    max-width: 100;
+    max-width: 100%;
 }
 
 html, body {
@@ -68,16 +68,16 @@ body.light-mode .navbar-dark .nav-link
 }
 
 body.light-mode {
-    --text-main: #333333;
-    --text-sub: #666666;
+    --text-main: #212529;
+    --text-sub: #2F3338;
     --terminal-bg: rgba(255, 255, 255, 0.15);
     --terminal-border: 1px solid rgba(0, 0, 0, 0.1);
-    --project-box: linear-gradient(135deg, #9194E6 50%, #54549C 50%)
+    --project-box: linear-gradient(135deg, #C9CBF7 50%, #B3B5F0 50%);
 }
 
 #my-navbar
 {
-    font-size: 1.25vw;
+    font-size: clamp(0.8rem, 1.25vw, 1.5rem);
     background-color: rgba(33, 37, 41, 0.45) !important;
 
     backdrop-filter: blur(12px);
@@ -121,6 +121,11 @@ body.light-mode #my-navbar
 
 section
 {
+    padding: 5rem 0;
+}
+
+#home
+{
     min-height: 100vh;
 }
 
@@ -128,7 +133,7 @@ section
 {
     font-family: 'Geist Pixel', sans-serif;
     font-weight: bold;
-    font-size: 70px;
+    font-size: clamp(2rem, 10vw, 70px);
     color: var(--text-main);
     cursor: pointer;
 }
@@ -145,11 +150,16 @@ section
     51%, 100% {opacity: 0;}
 }
 
-#under-title
+.under-title
 {
     font-family: 'Geist Pixel', sans-serif;
-    font-size: 20px;
+    font-size: clamp(1rem, 4vw, 20px);
     color: var(--text-sub);
+}
+
+#about-content
+{
+    width: min(100% - 1.5rem, max(50%, 720px));
 }
 
 #custom-terminal
@@ -160,8 +170,9 @@ section
     font-family: monospace;
 }
 
-#about-me-header
+.section-header
 {
+    font-size: 2.5rem;
     font-family: 'Geist Pixel', sans-serif;
     color: var(--text-main);
 }
@@ -206,15 +217,59 @@ section
     outline: none;
     color: var(--text-sub);
     flex-grow: 1;
+    min-width: 0;
 }
 
 .command-link 
 {
   cursor: pointer;
+  text-decoration: underline dotted;
+  text-underline-offset: 4px;
 }
 .command-link:hover 
 {
   opacity: 0.8;
+}
+
+.section-intro, .experience-item, footer
+{
+    color: var(--text-sub);
+    font-family: monospace;
+    font-size: 1.1rem;
+}
+
+.under-title a, .section-intro a, footer a
+{
+    color: var(--text-main);
+}
+
+.experience-list
+{
+    list-style: none;
+    width: min(100%, 720px);
+    margin: 2rem auto 0;
+    padding: 0;
+}
+
+.experience-item
+{
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 1rem;
+    border: var(--terminal-border);
+    border-radius: 1rem;
+    background-color: var(--terminal-bg);
+}
+
+.experience-item h3
+{
+    color: var(--text-main);
+    font-size: 1.35rem;
+    font-weight: bold;
+}
+
+.experience-item p
+{
+    margin: 0;
 }
 
 .project-box
