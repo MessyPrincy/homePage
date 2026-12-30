@@ -157,6 +157,13 @@ section
     color: var(--text-sub);
 }
 
+.side-link
+{
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
 #about-content
 {
     width: min(100% - 1.5rem, max(50%, 720px));
