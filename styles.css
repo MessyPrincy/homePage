@@ -307,3 +307,57 @@ section
     font-family: monospace;
     font-size: 20px;
 }
+
+
+/* Looks like a stack of cards, since it holds several projects */
+.project-package
+{
+    margin-bottom: 12px;
+    box-shadow: 6px 6px 0 -1px #1a1a2e, 6px 6px 0 0 grey, 12px 12px 0 -1px #1a1a2e, 12px 12px 0 0 grey;
+}
+
+body.light-mode .project-package
+{
+    box-shadow: 6px 6px 0 -1px #B3B5F0, 6px 6px 0 0 grey, 12px 12px 0 -1px #B3B5F0, 12px 12px 0 0 grey;
+}
+
+.package-toggle
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    border: none;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    text-align: start;
+}
+
+.package-toggle:focus-visible
+{
+    outline: none;
+}
+
+.package-toggle:focus-visible::after
+{
+    outline: 3px solid var(--text-main);
+    outline-offset: 2px;
+    border-radius: 1rem;
+}
+
+.package-chevron
+{
+    width: 0.5em;
+    height: 0.5em;
+    margin-right: 0.25em;
+    border-right: 3px solid currentColor;
+    border-bottom: 3px solid currentColor;
+    transform: rotate(45deg);
+    transition: transform 0.35s ease;
+}
+
+.package-toggle[aria-expanded="true"] .package-chevron
+{
+    transform: rotate(-135deg);
+}

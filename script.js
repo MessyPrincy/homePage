@@ -14,7 +14,7 @@ const responses = {
     - <span class="command-link" data-command="github">github</span>
     - <span class="command-link" data-command="organization">organization</span>
     - <span class="command-link" data-command="hermes">hermes</span>`,
-    about: `Hi, I'm Messy; a self-taught developer. I build Minecraft plugins in Java and lead development for a community Minecraft server. I'm currently learning Rust and looking for a junior backend role.`,
+    about: `Hi, I'm Meßy; a self-taught developer. I build Minecraft plugins in Java and lead development for a community Minecraft server. I'm currently learning Rust and looking for a junior backend role.`,
     skills: `    [Frontend]: HTML, CSS, Bootstrap
     [Backend]: Java, Python, MariaDB, MySQL, SQLite
     [Other Skills]: C, Linux, Git, APIs, Kanban Boards

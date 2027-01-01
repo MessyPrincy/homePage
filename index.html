@@ -95,51 +95,112 @@
                     <h2 class="section-header text-center mb-4">Projects</h2>
                     <div class="row g-4 justify-content-center">
                         <div class="col-12 col-md-6">
-                            <div class="project-box border rounded-4 position-relative h-100 p-4 text-white overflow-hidden shadow-sm">
-                                <div class="w-75 text-start">
-                                    <h3 class="project-header fs-3 fw-bold mb-0">MessyEnchants</h3>
+                            <div class="project-box project-package border rounded-4 position-relative h-100 p-4 text-white">
+                                <div class="text-start">
+                                    <h3 class="project-header fs-3 fw-bold mb-0">
+                                        <button type="button" class="package-toggle stretched-link collapsed" data-bs-toggle="collapse" data-bs-target="#messy-plugins" aria-expanded="false" aria-controls="messy-plugins">
+                                            <span>Meßy's Plugins</span>
+                                            <span class="package-chevron" aria-hidden="true"></span>
+                                        </button>
+                                    </h3>
                                     <span class="badge bg-primary mt-1">Java</span>
+                                    <span class="badge bg-secondary mt-1">5 projects</span>
                                 </div>
                                 <div class="w-75 ms-auto text-end mt-5 pt-3">
                                     <p class="project-body mb-0 small opacity-90">
-                                        A Paper plugin adding 11 vanilla-style enchantments, plus tweaks to vanilla ones. Built on Paper's data-driven registries, with custom damage types.
+                                        My Minecraft plugins, all in one package: enchantments, relics, a journal, server utilities and cross-server chat.
                                     </p>
                                 </div>
-
-                                <a href="https://github.com/MessyPrincy/MessyEnchants" class="stretched-link" aria-label="MessyEnchants on GitHub"></a>
                             </div>
                         </div>
-                        <div class="col-12 col-md-6">
-                            <div class="project-box border rounded-4 position-relative h-100 p-4 text-white overflow-hidden shadow-sm">
-                                <div class="w-75 text-start">
-                                    <h3 class="project-header fs-3 fw-bold mb-0">Meßy's Relics</h3>
-                                    <span class="badge bg-primary mt-1">Java</span>
-                                </div>
-                                <div class="w-75 ms-auto text-end mt-5 pt-3">
-                                    <p class="project-body mb-0 small opacity-90">
-                                        A fun mod and plugin made for configurable lootbox-like items in Minecraft. Loot tables, spawning and items fully configurable
-                                    </p>
-                                </div>
+                        <div class="col-12 mt-0 order-md-2">
+                            <div class="collapse" id="messy-plugins">
+                                <div class="pt-4">
+                                    <div class="row g-4 justify-content-center">
+                                        <div class="col-12 col-md-6">
+                                            <div class="project-box border rounded-4 position-relative h-100 p-4 text-white overflow-hidden shadow-sm">
+                                                <div class="w-75 text-start">
+                                                    <h4 class="project-header fs-3 fw-bold mb-0">Meßy's Enchants</h4>
+                                                    <span class="badge bg-primary mt-1">Java</span>
+                                                    <span class="badge bg-primary mt-1">Paper</span>
+                                                </div>
+                                                <div class="w-75 ms-auto text-end mt-5 pt-3">
+                                                    <p class="project-body mb-0 small opacity-90">
+                                                        A Paper plugin adding 11 vanilla-style enchantments, plus tweaks to vanilla ones. Built on Paper's data-driven registries, with custom damage types.
+                                                    </p>
+                                                </div>
 
-                                <a href="https://modrinth.com/mod/relics-messyprincy" class="stretched-link" aria-label="Meßy's Relics on Modrinth"></a>
+                                                <a href="https://github.com/MessyPrincy/MessyEnchants" class="stretched-link" aria-label="Meßy's Enchants on GitHub"></a>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-md-6">
+                                            <div class="project-box border rounded-4 position-relative h-100 p-4 text-white overflow-hidden shadow-sm">
+                                                <div class="w-75 text-start">
+                                                    <h4 class="project-header fs-3 fw-bold mb-0">Meßy's Relics</h4>
+                                                    <span class="badge bg-primary mt-1">Java</span>
+                                                </div>
+                                                <div class="w-75 ms-auto text-end mt-5 pt-3">
+                                                    <p class="project-body mb-0 small opacity-90">
+                                                        A fun mod and plugin made for configurable lootbox-like items in Minecraft. Loot tables, spawning and items fully configurable
+                                                    </p>
+                                                </div>
+
+                                                <a href="https://modrinth.com/mod/relics-messyprincy" class="stretched-link" aria-label="Meßy's Relics on Modrinth"></a>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-md-6">
+                                            <div class="project-box border rounded-4 position-relative h-100 p-4 text-white overflow-hidden shadow-sm">
+                                                <div class="w-75 text-start">
+                                                    <h4 class="project-header fs-3 fw-bold mb-0">Meßy's Journal</h4>
+                                                    <span class="badge bg-primary mt-1">Java</span>
+                                                    <span class="badge bg-primary mt-1">Paper</span>
+                                                </div>
+                                                <div class="w-75 ms-auto text-end mt-5 pt-3">
+                                                    <p class="project-body mb-0 small opacity-90">
+                                                        A fully configurable journal paper plugin designed for Minecraft servers. Easy to use, flexible and production-ready.
+                                                    </p>
+                                                </div>
+
+                                                <a href="https://github.com/MessyPrincy/MessyJournal" class="stretched-link" aria-label="Meßy's Journal on GitHub"></a>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-md-6">
+                                            <div class="project-box border rounded-4 position-relative h-100 p-4 text-white overflow-hidden shadow-sm">
+                                                <div class="w-75 text-start">
+                                                    <h4 class="project-header fs-3 fw-bold mb-0">Meßy's Utils</h4>
+                                                    <span class="badge bg-primary mt-1">Java</span>
+                                                    <span class="badge bg-primary mt-1">Paper</span>
+                                                </div>
+                                                <div class="w-75 ms-auto text-end mt-5 pt-3">
+                                                    <p class="project-body mb-0 small opacity-90">
+                                                        A Paper plugin with the everyday extras for an SMP: staff chat, toggleable chatbot messages and a few silly commands. Pairs with Meßy's Velocity to share chat across servers.
+                                                    </p>
+                                                </div>
+
+                                                <a href="https://github.com/MessyPrincy/MessyUtils" class="stretched-link" aria-label="Meßy's Utils on GitHub"></a>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-md-6">
+                                            <div class="project-box border rounded-4 position-relative h-100 p-4 text-white overflow-hidden shadow-sm">
+                                                <div class="w-75 text-start">
+                                                    <h4 class="project-header fs-3 fw-bold mb-0">Meßy's Velocity</h4>
+                                                    <span class="badge bg-primary mt-1">Java</span>
+                                                    <span class="badge bg-primary mt-1">Velocity</span>
+                                                </div>
+                                                <div class="w-75 ms-auto text-end mt-5 pt-3">
+                                                    <p class="project-body mb-0 small opacity-90">
+                                                        A Velocity proxy plugin that forwards chat between every server on a network, with private messages and replies that work across servers.
+                                                    </p>
+                                                </div>
+
+                                                <a href="https://github.com/MessyPrincy/MessyV" class="stretched-link" aria-label="Meßy's Velocity on GitHub"></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
                             </div>
                         </div>
-                        <div class="col-12 col-md-6">
-                            <div class="project-box border rounded-4 position-relative h-100 p-4 text-white overflow-hidden shadow-sm">
-                                <div class="w-75 text-start">
-                                    <h3 class="project-header fs-3 fw-bold mb-0">Meßy's Journal</h3>
-                                    <span class="badge bg-primary mt-1">Java</span>
-                                </div>
-                                <div class="w-75 ms-auto text-end mt-5 pt-3">
-                                    <p class="project-body mb-0 small opacity-90">
-                                        A fully configurable journal paper plugin designed for Minecraft servers. Easy to use, flexible and production-ready.
-                                    </p>
-                                </div>
-
-                                <a href="https://github.com/MessyPrincy/MessyJournal" class="stretched-link" aria-label="Meßy's Journal on GitHub"></a>
-                            </div>
-                        </div>
-                        <div class="col-12 col-md-6">
+                        <div class="col-12 col-md-6 order-md-1">
                             <div class="project-box border rounded-4 position-relative h-100 p-4 text-white overflow-hidden shadow-sm">
                                 <div class="w-75 text-start">
                                     <h3 class="project-header fs-3 fw-bold mb-0">Program Silver</h3>
