@@ -12,8 +12,7 @@ const responses = {
     - <span class="command-link" data-command="skills">skills</span>
     - <span class="command-link" data-command="courses">courses</span>
     - <span class="command-link" data-command="github">github</span>
-    - <span class="command-link" data-command="organization">organization</span>
-    - <span class="command-link" data-command="hermes">hermes</span>`,
+    - <span class="command-link" data-command="organization">organization</span>`,
     about: `Hi, I'm Meßy; a self-taught developer. I build Minecraft plugins in Java and lead development for a community Minecraft server. I'm currently learning Rust and looking for a junior backend role.`,
     skills: `    [Frontend]: HTML, CSS, Bootstrap
     [Backend]: Java, Python, MariaDB, MySQL, SQLite
@@ -23,8 +22,7 @@ const responses = {
     - CS50 Python (Harvard), final project remaining
     - MOOC.fi Java Programming (University of Helsinki), in progress`,
     github: `Check out my work: <a class="terminal-a" href="https://github.com/MessyPrincy">https://github.com/MessyPrincy</a>`,
-    organization: `Lead developer on a community Minecraft server, working with a small team: <a class="terminal-a" href="https://github.com/DougDougDevDev">https://github.com/DougDougDevDev</a>`,
-    hermes: `Hermes, a kanban board that runs in your browser: <a class="terminal-a" href="https://hermes.messyprincy.dev">https://hermes.messyprincy.dev</a>`
+    organization: `Lead developer on a community Minecraft server, working with a small team: <a class="terminal-a" href="https://github.com/DougDougDevDev">https://github.com/DougDougDevDev</a>`
 };
 let titleCurrentIndex = 0;
 let professionCurrentIndex = 0;
